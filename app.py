@@ -1,3 +1,5 @@
+import sys, os
+sys.path.append(os.path.dirname(os.path.abspath(__file__)))
 import streamlit as st
 from src.extractive import extractive_summary
 from src.abstractive import Summarizer
