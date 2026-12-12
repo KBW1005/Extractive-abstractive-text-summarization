@@ -8,6 +8,10 @@ def clean_text(text):
 from sumy.parsers.plaintext import PlaintextParser
 from sumy.nlp.tokenizers import Tokenizer
 from sumy.summarizers.text_rank import TextRankSummarizer
+import nltk
+
+for pkg in ["punkt", "punkt_tab", "stopwords"]:
+    nltk.download(pkg, quiet=True)
 
 def extractive_summary(text, sentence_count=5):
 
