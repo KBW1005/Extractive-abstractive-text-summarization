@@ -5,3 +5,5 @@ protobuf
 pandas
 nltk
 rouge-score
+sumy
+nltk
